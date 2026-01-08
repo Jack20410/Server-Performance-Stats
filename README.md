@@ -3,7 +3,7 @@
 A bash script that displays comprehensive server performance statistics with color-coded output.
 
 ## Project URL
-https://roadmap.sh/projects/server-stats
+This project is part of [Roadmap.sh](https://roadmap.sh/projects/server-stats) projects.
 
 ## Quick Start
 
