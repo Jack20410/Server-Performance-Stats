@@ -2,6 +2,9 @@
 
 A bash script that displays comprehensive server performance statistics with color-coded output.
 
+## Project URL
+https://roadmap.sh/projects/server-stats
+
 ## Quick Start
 
 ```bash
